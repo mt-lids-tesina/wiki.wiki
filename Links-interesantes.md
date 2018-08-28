@@ -1,0 +1,1 @@
+[Normalización de datos geográficos](https://medium.com/datos-argentina/datos-geogr%C3%A1ficos-un-servicio-de-normalizaci%C3%B3n-eecd32fe4d8d)
