@@ -1,3 +1,5 @@
 [Normalización de datos geográficos](https://medium.com/datos-argentina/datos-geogr%C3%A1ficos-un-servicio-de-normalizaci%C3%B3n-eecd32fe4d8d)
 
 [Librería NPM para convertir xslx -> json](https://www.npmjs.com/package/xlsx-to-json)
+
+[Web para convertir xslx -> json](http://beautifytools.com/excel-to-json-converter.php)
