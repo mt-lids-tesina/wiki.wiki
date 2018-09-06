@@ -3,3 +3,6 @@
 [Librería NPM para convertir xslx -> json](https://www.npmjs.com/package/xlsx-to-json)
 
 [Web para convertir xslx -> json](http://beautifytools.com/excel-to-json-converter.php)
+
+[Búsqueda de datasets en Google (nueva herramienta)](https://toolbox.google.com/datasetsearch)
+
