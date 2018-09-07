@@ -9,3 +9,4 @@ Repositorio utilizado para ir volcando información relacionada a mi tesina de l
 * ElasticSearch
 * Ushahidi
 
+### [Links Interesantes/útiles observados](https://github.com/mt-lids-tesina/wiki/wiki/Links-interesantes)
